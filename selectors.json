@@ -1,0 +1,46 @@
+{
+  "updatedAt": "2026-03-14T00:00:00Z",
+  "features": {
+    "linkedin-feed": {
+      "platform": "linkedin",
+      "selectors": [
+        "[data-view-name='feed-full-update']",
+        "[data-view-name='feed-nav-feed-sort-toggle']"
+      ],
+      "css": "html:not(.df-linkedin-disabled) :is([data-view-name='feed-full-update'], [data-view-name='feed-nav-feed-sort-toggle']) { display: none !important; }\nhtml.df-linkedin-disabled :is([data-view-name='feed-full-update'], [data-view-name='feed-nav-feed-sort-toggle']) { display: revert !important; }"
+    },
+    "linkedin-premium-upsell": {
+      "platform": "linkedin",
+      "selectors": [
+        "[data-view-name='home-nav-left-rail-growth-widgets-my-premium']",
+        "[data-view-name='home-nav-left-rail-page-premium-upsell-cta']"
+      ],
+      "css": "html:not(.df-linkedin-hide-premium-upsell-disabled) :is([data-view-name='home-nav-left-rail-growth-widgets-my-premium'], [data-view-name='home-nav-left-rail-page-premium-upsell-cta']) { display: none !important; }\nhtml.df-linkedin-hide-premium-upsell-disabled :is([data-view-name='home-nav-left-rail-growth-widgets-my-premium'], [data-view-name='home-nav-left-rail-page-premium-upsell-cta']) { display: revert !important; }"
+    },
+    "youtube-home-feed": {
+      "platform": "youtube",
+      "selectors": ["ytd-rich-grid-renderer"],
+      "css": "html.df-youtube-is-home ytd-rich-grid-renderer { display: none !important; }\nhtml.df-youtube-is-home.df-youtube-feed-disabled ytd-rich-grid-renderer { display: revert !important; }"
+    },
+    "youtube-sidebar": {
+      "platform": "youtube",
+      "selectors": ["#secondary", "ytd-watch-next-secondary-results-renderer"],
+      "css": "html.df-youtube-is-watch :is(#secondary, ytd-watch-next-secondary-results-renderer) { display: none !important; }\nhtml.df-youtube-is-watch.df-youtube-hide-sidebar-disabled :is(#secondary, ytd-watch-next-secondary-results-renderer) { display: revert !important; }"
+    },
+    "youtube-comments": {
+      "platform": "youtube",
+      "selectors": ["ytd-comments"],
+      "css": "html.df-youtube-is-watch ytd-comments { display: none !important; }\nhtml.df-youtube-is-watch.df-youtube-hide-comments-disabled ytd-comments { display: revert !important; }"
+    },
+    "reddit-feed": {
+      "platform": "reddit",
+      "selectors": ["shreddit-feed"],
+      "css": "html.df-reddit-is-home shreddit-feed { display: none !important; }\nhtml.df-reddit-is-home.df-reddit-feed-disabled shreddit-feed { display: revert !important; }"
+    },
+    "reddit-recent-posts": {
+      "platform": "reddit",
+      "selectors": ["shreddit-recent-pages", "shreddit-recent-posts"],
+      "css": "html:not(.df-reddit-hide-recent-posts-disabled) :is(shreddit-recent-pages, shreddit-recent-posts) { display: none !important; }\nhtml.df-reddit-hide-recent-posts-disabled :is(shreddit-recent-pages, shreddit-recent-posts) { display: revert !important; }"
+    }
+  }
+}
